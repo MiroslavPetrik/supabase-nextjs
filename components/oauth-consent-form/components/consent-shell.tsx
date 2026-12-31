@@ -1,10 +1,9 @@
+import type { PropsWithChildren } from "react";
 import { Card, CardContent } from "@/components/ui/card";
-import { ConsentHeader } from "./consent-header";
 
-export function ConsentShell({ children }: { children: React.ReactNode }) {
+export function ConsentShell({ children }: PropsWithChildren) {
   return (
     <Card>
-      <ConsentHeader clientName="OAuth Client" productName="My App" />
       <CardContent>{children}</CardContent>
     </Card>
   );

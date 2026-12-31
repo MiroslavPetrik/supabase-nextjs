@@ -1,4 +1,5 @@
 import { AuthorizationDetailsForm } from "@/components/oauth-consent-form";
+
 type Props = {
   searchParams: Promise<{
     authorization_id?: string;
